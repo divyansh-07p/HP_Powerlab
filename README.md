@@ -159,11 +159,11 @@ AI pre-screening only affects **truck dispatch**, not final acceptance.
 
 ## 🚧 Current Status
 
-✔ End-to-end system architecture designed
-✔ AI impurity pre-screening module implemented (demo)
-✔ IoT quality monitoring framework defined
-✔ Prediction and logistics logic designed
-✔ Central dashboard prototype built
+*✔ End-to-end system architecture designed
+*✔ AI impurity pre-screening module implemented (demo)
+*✔ IoT quality monitoring framework defined
+*✔ Prediction and logistics logic designed
+*✔ Central dashboard prototype built
 
 ---
 
@@ -178,4 +178,5 @@ AI pre-screening only affects **truck dispatch**, not final acceptance.
 * Alignment with **SATAT** and **GOBARdhan** reporting requirements
 
 ---
+
 
